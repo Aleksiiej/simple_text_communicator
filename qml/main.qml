@@ -24,8 +24,6 @@ ApplicationWindow
         anchors.fill: parent
         property string state: "Disconnected"
 
-        signal clearTextBar()
-
         StatusBar
         {
             id: statusBar
