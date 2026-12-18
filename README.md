@@ -1,7 +1,7 @@
 ## Simple Text Communicator Project
 
 # Project Overview
-Project of simple text communicator, create to expand knowledge about QT libraries and gather fundamental knowledge about TCP protocols and network communcations.
+Project of simple text communicator, create to expand knowledge about QT libraries and gather fundamental knowledge about TCP protocols and network communications.
 Architecture of this application is - as name said - simple. Frontend is written with QML langague. User decides whether he wants to start new server or be a client.
 Depending from that, QML frontend creates underlying C++ classes managing transmitting data over a network.
 That is probably last of my projects created without use of AI created code.
